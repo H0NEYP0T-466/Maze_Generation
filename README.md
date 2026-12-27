@@ -1,3 +1,5 @@
+![Maze Generation project banner](docs/assets/banner.svg)
+
 # 🌟 Maze Generation
 
 ![GitHub License](https://img.shields.io/github/license/H0NEYP0T-466/Maze_Generation?style=for-the-badge&color=brightgreen)
