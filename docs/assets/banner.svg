@@ -1,27 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-<title id="title">Maze Generation</title><desc id="desc">A moonlit three-dimensional labyrinth with a softly lit winding passage, inspired by the C++ maze generator and solver.</desc>
-<defs>
-<radialGradient id="night" cx=".7" cy=".6" r=".8"><stop stop-color="#233f55"/><stop offset="1" stop-color="#0f172b"/></radialGradient>
-<linearGradient id="ground" x2="0" y2="1"><stop stop-color="#234655"/><stop offset="1" stop-color="#12313f"/></linearGradient>
-<linearGradient id="wall" x2="1" y2="1"><stop stop-color="#8fb9bb"/><stop offset=".26" stop-color="#527c85"/><stop offset="1" stop-color="#213d52"/></linearGradient>
-<linearGradient id="path" x2="1" y2="0"><stop stop-color="#7bf0ce"/><stop offset=".58" stop-color="#dbffca"/><stop offset="1" stop-color="#ffcf7d"/></linearGradient>
-</defs>
-<rect width="1200" height="320" rx="22" fill="url(#night)"/>
-<g transform="translate(670 18) matrix(.98 .187 -.57 .54 0 0)">
-<path d="M0 40L500 40 500 358 0 358Z" fill="#081728" opacity=".5" transform="translate(12 22)"/>
-<rect x="0" y="40" width="500" height="318" fill="url(#ground)" stroke="#62868f" stroke-width="2"/>
-<g fill="none" stroke="#7bffce" stroke-width="14" stroke-linecap="round" opacity=".13"><path d="M6 76H48V162H125V230H205V107H294V280H378V185H456V322H493"/></g>
-<g fill="none" stroke="url(#path)" stroke-linecap="round" stroke-linejoin="round"><path d="M6 76H48V162H125V230H205V107H294V280H378V185H456V322H493" stroke-width="5"/><path d="M6 76H48V162H125V230H205V107H294V280H378V185H456V322H493" stroke="#eaffdd" stroke-width="1.4"/></g>
-<g stroke="#112938" stroke-width="18" fill="none" stroke-linecap="square" stroke-linejoin="miter" transform="translate(0 10)">
-<path d="M0 40H500V293M500 347V358H0V105M0 40V48M80 40V127H153V194M0 200H88V358M161 40V82H232V40M246 40V91M246 125V165H279M309 165H326V40M0 290H161V265H246V358M246 265H263V207M326 165V245H350V261M350 299V324M405 40V142H470V40M405 142V155H348V122H326M405 215V300H425V358M470 215H500"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>Maze Generation</title><desc>A cyan solution path threads a rectangular maze from left to right.</desc>
+<path fill="#0a2033" d="M0 0h1200v300H0z"/>
+<g font-family="monospace" fill="#ffdf8a">
+<text x="40" y="139" font-size="60" font-weight="bold">Maze Generation</text>
+<text x="44" y="196" font-size="29" fill="white">DFS generator / BFS solver</text>
 </g>
-<g stroke="url(#wall)" stroke-width="15" fill="none" stroke-linecap="square" stroke-linejoin="miter">
-<path d="M0 40H500V293M500 347V358H0V105M0 40V48M80 40V127H153V194M0 200H88V358M161 40V82H232V40M246 40V91M246 125V165H279M309 165H326V40M0 290H161V265H246V358M246 265H263V207M326 165V245H350V261M350 299V324M405 40V142H470V40M405 142V155H348V122H326M405 215V300H425V358M470 215H500"/>
+<g fill="none" stroke-width="6" stroke="#ffdf8a">
+<path d="M656 40H1140V216M1140 260H656V84M700 40v88h88V84h88v88h88v-44m44-44h44v44h44v88h-88v-44h44M656 172h88v44h88v-88M700 216v44M744 40v44M788 128v44M876 260v-44h132v44M920 40v88M1008 84v44M1096 40v44M964 216v44"/>
+<path stroke="#42e4cb" stroke-linejoin="round" d="M634 62h44v88h88v44h44v-88h44v88h132v-132h88v44h44v132h44"/>
 </g>
-<g stroke="#aecbca" stroke-width="2" opacity=".8" fill="none">
-<path d="M0 33H508M80 33V122H153V191M161 33V75H232V33M246 33V85M246 127V158H278M310 158H326V33M0 283H161V258H246M405 33V135H470M405 208V293H425"/>
-</g>
-<circle cx="7" cy="76" r="8" fill="#e9ffe1"/><circle cx="493" cy="322" r="8" fill="#ffd38a"/>
-</g>
-<g fill="#eff8f5"><text x="49" y="133" font-family="Arial,sans-serif" font-weight="bold" font-size="85" letter-spacing="-3">Maze</text><text x="48" y="213" font-family="Arial,sans-serif" font-weight="bold" font-size="85" letter-spacing="-4">Generation</text><text x="53" y="257" font-family="Arial,sans-serif" font-size="25" fill="#a4dfcb">From DFS to the shortest BFS path.</text></g>
 </svg>
